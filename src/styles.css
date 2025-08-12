@@ -1,1 +1,13 @@
-/* You can add global styles to this file, and also import other style files */
+/* 2カラム共通ユーティリティ: .two-col, .left, .right */
+.two-col{
+    display:grid; grid-template-columns: 1fr 1.6fr; gap:16px; align-items:start;
+  }
+  .left, .right{ background:#fff; border:1px solid #e5e7eb; border-radius:12px; padding:16px; }
+  .section-title{ font-weight:600; margin-bottom:8px; }
+  .list{ display:flex; flex-direction:column; gap:8px; }
+  
+  /* レスポンシブ（幅狭時は縦並び） */
+  @media (max-width: 960px){
+    .two-col{ grid-template-columns: 1fr; }
+  }
+  
